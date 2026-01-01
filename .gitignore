@@ -1,0 +1,18 @@
+# System
+.DS_Store
+
+# Build Directories
+build/
+build_debug/
+build_release/
+bin/
+lib/
+install/
+
+# IDEs
+.vscode/
+.idea/
+
+# QuantLib Specific
+quantlib/QuantLib/
+quantlib/QuantLibProject/
